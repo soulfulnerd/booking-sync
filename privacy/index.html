@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking Sync Privacy</title>
+  <meta name="description" content="How Soulfulnerds Booking Sync uses Google Calendar data.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="meta">Soulfulnerds Booking Sync · Last updated 1 December 2026</p>
+
+  <p>This policy explains what Soulfulnerds Booking Sync ("Booking Sync") does with data from a
+  Google Account when a business owner connects it to their website. It covers the Google
+  connection only; each business's website has its own privacy policy for its customers.</p>
+
+  <h2>What we access</h2>
+  <ul>
+    <li><strong>Your email address</strong> (Google scopes <code>openid</code>,
+      <code>userinfo.email</code>): to show which account is connected.</li>
+    <li><strong>Free/busy times on your main calendar</strong> (<code>calendar.freebusy</code>):
+      start and end times only, never event titles, descriptions, attendees or locations.</li>
+    <li><strong>One calendar Booking Sync creates</strong> (<code>calendar.app.created</code>): it
+      creates a dedicated bookings calendar and reads, adds, changes and deletes events on that
+      calendar only. It cannot see or change your other calendars.</li>
+  </ul>
+
+  <h2>How we use it</h2>
+  <ul>
+    <li>Busy times are used only to mark booking slots on your website as unavailable.</li>
+    <li>Website bookings are written to the bookings calendar so they appear in your Google Calendar.</li>
+    <li>Your email address is shown in your website's admin panel.</li>
+  </ul>
+  <p>We do not use Google data for advertising, do not sell it, and do not share it with anyone
+  except as needed to run your website's booking system or as required by law. No person reads
+  your calendar data except to fix a problem you ask us to look at.</p>
+  <p>Booking Sync's use of information received from Google APIs adheres to the
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+  User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Storage and security</h2>
+  <ul>
+    <li>The access token Google issues is stored encrypted (AES-GCM) on your website's server and
+      sent only to Google over HTTPS.</li>
+    <li>Busy times are kept only as the latest snapshot needed for availability and are replaced at
+      each sync (about every 10 minutes).</li>
+    <li>Booking details live in your website's own database, as they do without Google connected.</li>
+  </ul>
+
+  <h2>Disconnecting and deletion</h2>
+  <p>Disconnect at any time from your website's admin panel: the token is revoked with Google and
+  deleted from our server, and syncing stops. The bookings calendar and its events stay in your
+  Google Calendar for you to keep or delete. You can also remove access at
+  <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+  To ask for any other data to be deleted, email us.</p>
+
+  <h2>Changes and contact</h2>
+  <p>If this policy changes, the date above will change. Questions:
+  <a href="mailto:soulfulnerds@gmail.com">soulfulnerds@gmail.com</a>.</p>
+
+  <footer><a href="../">Soulfulnerds Booking Sync</a></footer>
+</main>
+</body>
+</html>
